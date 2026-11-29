@@ -9,61 +9,67 @@ export default function WorkingWithMe() {
     <>
       <h1>How to work with me</h1>
       <p className="muted">
-        A shortcut for anyone collaborating with me, written for myself
-        rather than any employer.
+        Notes for anyone who works with me. This is personal and does not
+        speak for any employer.
       </p>
 
       <h2>If you&apos;re sending me something</h2>
       <p>
-        Lead with the ask, and put it where I can&apos;t miss it — first
-        line, not paragraph three. Tell me what you&apos;ve tried and where
-        you got stuck, not just that it&apos;s broken. I&apos;d rather see
-        the rough draft on day one than the polished thing a week late and
-        pointed the wrong way — that&apos;s true of code, docs, everything.
+        Put the ask in the first line. Tell me what you tried and where you
+        got stuck. &quot;It&apos;s broken&quot; on its own gives me nothing
+        to work with.
       </p>
       <p>
-        Default to writing it down over talking about it — a message, a PR
-        comment, a doc. It&apos;s searchable later and it forces the thinking
-        to actually happen. The exception is when I&apos;m the blocker: then
-        just interrupt me.
+        Send me the rough draft early. A rough draft on day one is more
+        useful to me than a polished version a week later that solves the
+        wrong problem.
+      </p>
+      <p>
+        Write it down if you can. A message or a PR comment is fine. I can
+        search it later, and writing makes you think it through. If I&apos;m
+        the one blocking you, ignore this and interrupt me.
       </p>
 
       <h2>If I&apos;m sending you something</h2>
       <p>
-        I&apos;ll ask a lot of questions up front, before I start — I&apos;d
-        rather we&apos;re properly aligned than find out three days in that I
-        built the wrong thing. That&apos;s the front-loaded part; once
-        I&apos;m actually building, I&apos;m not narrating progress.
+        Most of my questions come before I start, and this is also when I
+        experiment. I want us to agree on what I&apos;m building before I
+        build it. Once I start, I go quiet until there is something to show.
       </p>
       <p>
-        I&apos;ll tell you what I want from you when I hand something over.
-        If I ask for a review early, I&apos;ll say what kind (sanity check
-        vs. full review). If I don&apos;t say, assume I&apos;ve tested it
-        thoroughly myself and I&apos;m asking for the full review — I
-        don&apos;t hand off half-baked work by default.
+        When I hand something over, I&apos;ll say what I want from you. If I
+        ask for a review early, I&apos;ll say if it&apos;s a sanity check or
+        a full review. If I say nothing, I&apos;ve tested it myself and I
+        want the full review.
       </p>
       <p>
-        I like experimenting and understanding things properly before I
-        commit to an approach, but that happens in the questions phase, not
-        in what lands in your inbox.
-      </p>
-      <p>
-        Slow replies usually mean heads-down, not ignoring you — nudge me if
-        it&apos;s actually urgent.
+        If I&apos;m slow to reply, I&apos;m probably heads-down. Nudge me if
+        it&apos;s urgent.
       </p>
 
-      <h2>How I think about the work itself</h2>
+      <h2>How I think about the work</h2>
       <p>
-        Depth over breadth. I&apos;d rather get one part of a system
-        genuinely right than have five half-built features. If a claim&apos;s
-        checkable, I&apos;d rather prove it (benchmark, test, graph) than
-        assert it.
+        I question the problem a lot. I want to be sure that we solve the
+        real problem, and that the solution is the best one for it. The only
+        way I know to do that is to break the problem down and keep asking
+        questions until I understand it. So bear with me :)
+      </p>
+      <p>
+        I like distractions. When I find something new and interesting, I
+        want to work on it, and that can become a lot of different things at
+        once. I use a few techniques to stay focused and organised. If you
+        see me drift, pull me back.
+      </p>
+      <p>
+        I prefer to finish one part of a system well before I start the next.
+        If a claim can be checked, I&apos;ll show the benchmark, test or
+        graph.
       </p>
 
       <h2>Reach me</h2>
       <p>
-        <strong>Discord:</strong> <code>izman48</code> — quickest way to get
-        my attention.
+        <strong>Discord:</strong> <code>izman48</code>. This is the fastest
+        way to get my attention.
       </p>
     </>
   );
